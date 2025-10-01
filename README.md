@@ -1,0 +1,2 @@
+# marketmind
+Produktanalyse für Verkaufsdaten
